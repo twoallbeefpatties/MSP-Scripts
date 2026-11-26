@@ -1,0 +1,150 @@
+groupid,permissionid,permissionname,description,viewonly,parentpermissionid,systemlevelonly,organizationlevelonly,permissionsetid
+2,205,ACCESS_GROUPS_ALL,Allow to manage access groups,FALSE,,FALSE,TRUE,2901
+2,206,ACCESS_GROUPS_VIEW,Allow to view access groups,TRUE,205,FALSE,TRUE,2901
+3,1701,ACTIVE_ISSUES_VIEW,Allowed to view active issues page,TRUE,,FALSE,FALSE,1045
+14,3001,AGENT_LOGS_DOWNLOAD_ALL,Allowed to download agent logs,FALSE,,FALSE,FALSE,3000
+17,1709,ALERTS_ACKNOWLEDGE_ALL,permission to acknowledge active issues alerts,FALSE,,FALSE,FALSE,1051
+3,303,ALL_DEVICE_VIEW,Allowed to view all devices page,TRUE,,FALSE,FALSE,1004
+28,3551,APPLE_DEVICE_MANAGEMENT_APPS_AND_BOOKS_ALL,Allow installation of Apps & Books in Device Management for Apple,FALSE,,FALSE,FALSE,3550
+28,3552,APPLE_DEVICE_MANAGEMENT_APPS_AND_BOOKS_VIEW,Allow view access to Apps & Books in Device Management for Apple,TRUE,3551,FALSE,FALSE,3550
+28,3511,APPLE_DEVICE_MANAGEMENT_CERTIFICATES_ALL,Allow access to Device Management for Apple certificates wizard,FALSE,,FALSE,FALSE,3510
+28,3512,APPLE_DEVICE_MANAGEMENT_CERTIFICATES_VIEW,Allow access to Device Management for Apple certificates wizard,TRUE,3511,FALSE,FALSE,3510
+28,3541,APPLE_DEVICE_MANAGEMENT_COMMANDS_ALL,Allow execution of Device Management for Apple commands,FALSE,,FALSE,FALSE,3540
+28,3542,APPLE_DEVICE_MANAGEMENT_COMMANDS_VIEW,Allow access to Device Management for Apple commands,TRUE,3541,FALSE,FALSE,3540
+28,3521,APPLE_DEVICE_MANAGEMENT_PROFILE_DEPLOYMENT_ALL,Allow access to Device Management for Apple profile deployment tab,FALSE,,FALSE,FALSE,3520
+28,3522,APPLE_DEVICE_MANAGEMENT_PROFILE_DEPLOYMENT_VIEW,Allow access to Device Management for Apple profile deployment tab,TRUE,3521,FALSE,FALSE,3520
+28,3531,APPLE_DEVICE_MANAGEMENT_PROFILE_LIBRARY_ALL,Allow access to Device Management for Apple profile library tab,FALSE,,FALSE,FALSE,3530
+28,3532,APPLE_DEVICE_MANAGEMENT_PROFILE_LIBRARY_VIEW,Allow access to Device Management for Apple profile library tab,TRUE,3531,FALSE,FALSE,3530
+15,1502,APPLICATION_COMPLIANCE_ALL,Full control over application compliance,FALSE,,FALSE,TRUE,1039
+15,1503,APPLICATION_COMPLIANCE_VIEW,Read-only permission to view application compliance,TRUE,1502,FALSE,TRUE,1039
+24,310,AUDIT_TRAIL_VIEW,Permission to view audit trails,TRUE,,FALSE,FALSE,1009
+6,602,AUTOMATION_MANAGER_ALL,Allowed to run/configure AutomationManager,FALSE,,FALSE,TRUE,1014
+13,1303,BACKUP_MANAGER_PROFILES_ALL,Full control over Backup Manager Profiles,FALSE,,FALSE,TRUE,1036
+13,1302,BACKUP_MANAGER_PROFILES_VIEW,Read-only permission for Backup Manager Profiles,TRUE,1303,FALSE,TRUE,1036
+1,1401,BRANDING_ALL,BRANDING_ALL,FALSE,,FALSE,TRUE,1037
+29,3601,CLOUD_ASSET_MANAGER_ALERTS_VIEW,Allow access to Cloud Asset Manager Alerts,TRUE,,FALSE,TRUE,3600
+29,3611,CLOUD_ASSET_MANAGER_AUDIT_VIEW,Allow access to Cloud Asset Manager Audit,TRUE,,FALSE,TRUE,3610
+29,3621,CLOUD_ASSET_MANAGER_BACKUP_JOBS_VIEW,Allow access to Cloud Asset Manager Backup Jobs,TRUE,,FALSE,TRUE,3620
+29,3641,CLOUD_ASSET_MANAGER_SETUP_ALL,Allow access to Cloud Asset Manager Setup,FALSE,,FALSE,TRUE,3640
+29,3631,CLOUD_ASSET_MANAGER_VIEW,Allow access to Cloud Asset Manager Dashboard/Asset List,TRUE,,FALSE,TRUE,3630
+23,2311,COVE_BACKUP_VIEW,Allow access to Cove Backup tab,FALSE,,FALSE,TRUE,3100
+26,1403,CUSTOM_PROPERTIES_USE,Use Custom Property,FALSE,,FALSE,FALSE,2039
+26,1404,CUSTOM_PROPERTIES_VIEW,View Custom Property,TRUE,1403,FALSE,FALSE,2039
+26,1402,CUSTOM_PROPERTY_ADMIN,Manage Custom Property,FALSE,,FALSE,TRUE,2038
+17,1708,CUSTOM_SERVICE_ALL,CUSTOM_SERVICE_ALL,FALSE,,FALSE,TRUE,1050
+1,101,CUSTOMER_ORGANIZATION_ALL,Allowed to create newcustomer organization,FALSE,,FALSE,TRUE,1001
+3,402,DASHBOARDS_ALL,Allowed full control over Dashboards,FALSE,,FALSE,TRUE,1010
+3,401,DASHBOARDS_VIEW,Allowed to view existing Dashboards,TRUE,402,FALSE,FALSE,1010
+4,308,DEVICE_DOWNTIME_ALL,full control over device downtime,FALSE,,FALSE,FALSE,1007
+17,306,DEVICE_FILTERS_ALL,Full control over device filters,FALSE,,FALSE,FALSE,1006
+17,307,DEVICE_FILTERS_VIEW,Allowed to view device filters,TRUE,306,FALSE,FALSE,1006
+17,304,DEVICE_RULES_ALL,Full control over device rules,FALSE,,FALSE,TRUE,1005
+17,305,DEVICE_RULES_VIEW,Allowed to view device rules,TRUE,304,FALSE,TRUE,1005
+20,2001,DIRECT_SUPPORT_APPLICATIONS_ALL,full control over reactive-tool applications,FALSE,,FALSE,FALSE,2001
+20,2003,DIRECT_SUPPORT_COMMAND_PROMPT_ALL,full control over reactive-tool command prompt,FALSE,,FALSE,FALSE,2003
+25,2004,DIRECT_SUPPORT_DOMAIN_USER_MANAGEMENT_ALL,full control over reactive-tool domain user management,FALSE,,FALSE,TRUE,2004
+20,2005,DIRECT_SUPPORT_FILE_SYSTEM_ALL,full control over reactive-tool file system,FALSE,,FALSE,FALSE,2005
+20,2007,DIRECT_SUPPORT_POWER_MANAGEMENT_ALL,full control over reactive-tool power management,FALSE,,FALSE,FALSE,2007
+20,2008,DIRECT_SUPPORT_PRINTERS_ALL,full control over reactive-tool printers,FALSE,,FALSE,FALSE,2008
+20,2009,DIRECT_SUPPORT_PROCESSES_ALL,full control over reactive-tool processes,FALSE,,FALSE,FALSE,2009
+20,2010,DIRECT_SUPPORT_REGISTRY_ALL,full control over reactive-tool registry,FALSE,,FALSE,FALSE,2010
+20,2011,DIRECT_SUPPORT_SERVICES_ALL,full control over reactive-tool services,FALSE,,FALSE,FALSE,2011
+20,2012,DIRECT_SUPPORT_STARTUP_APPLICATIONS_ALL,full control over reactive-tool startup applications,FALSE,,FALSE,FALSE,2012
+20,2002,DIRECT_SUPPORT_TASK_EXECUTION_ALL,full control over reactive-tool automation policies,FALSE,,FALSE,FALSE,2002
+10,1002,DISCOVERY_JOBS_ALL,Allowed full control over discovery jobs,FALSE,,FALSE,TRUE,1025
+10,1001,DISCOVERY_JOBS_VIEW,Allowed to view discovery jobs,TRUE,1002,FALSE,TRUE,1025
+28,3561,DMA_APPLE_BUSINESS_MANAGER_ALL,Allow full access to Apple Business Manger in Device Management for Apple,FALSE,,FALSE,FALSE,3560
+28,3562,DMA_APPLE_BUSINESS_MANAGER_VIEW,Allow view access to Apple Business Manger in Device Management for Apple,TRUE,3561,FALSE,FALSE,3560
+11,1103,HELP_RESOURCES_VIEW,Allowed to view Help Resources,TRUE,,FALSE,FALSE,1027
+12,2702,INTEGRATION_DNS_FILTER_CONFIG_ALL,Allowed full control over DNS Filtering configuration,FALSE,,FALSE,TRUE,2700
+12,2701,INTEGRATION_DNS_FILTER_CONFIG_VIEW,Allowed to view DNS Filtering configuration,TRUE,2702,FALSE,TRUE,2700
+12,2802,INTEGRATION_INTUNE_CONFIG_ALL,Allowed full control over Intune configuration,FALSE,,FALSE,TRUE,2800
+12,2801,INTEGRATION_INTUNE_CONFIG_VIEW,Allowed to view Intune configuration,TRUE,2802,FALSE,TRUE,2800
+12,2502,INTEGRATION_SENTINELONE_CONFIG_ALL,Allowed full control over SentinelOne configuration,FALSE,,FALSE,TRUE,2500
+12,2501,INTEGRATION_SENTINELONE_CONFIG_VIEW,Allowed to view SentinelOne configuration,TRUE,2502,FALSE,TRUE,2500
+4,1813,LAN_DEVICE_MANAGEMENT_ADD,Add management of LAN Devices,FALSE,,FALSE,TRUE,1101
+4,1814,LAN_DEVICE_MANAGEMENT_DELETE,Delete management of LAN Devices,FALSE,,FALSE,TRUE,1102
+4,1815,LAN_DEVICE_MANAGEMENT_MOVE,Move management of LAN Devices,FALSE,,FALSE,TRUE,1103
+4,1811,LAN_DEVICE_SETTINGS_ALL,Full control of settings for LAN Devices,FALSE,,FALSE,FALSE,1100
+4,1812,LAN_DEVICE_SETTINGS_VIEW,Read-Only for LAN Devices,TRUE,1811,FALSE,FALSE,1100
+4,311,LAN_DEVICE_UPDATE_ASSET_INFO_ALL,Allowed to manage Update Asset Info,FALSE,,FALSE,FALSE,1063
+15,1504,LICENSE_COMPLIANCE_ALL,Full control over license compliance,FALSE,,FALSE,TRUE,1040
+12,2401,LIVECHAT_ALL,Allow access to LiveChat,FALSE,,FALSE,FALSE,2113
+18,1833,MOBILE_DEVICE_MANAGEMENT_ADD,Add management of Mobile Devices,FALSE,,FALSE,TRUE,1201
+18,1834,MOBILE_DEVICE_MANAGEMENT_DELETE,Delete management of Mobile Devices,FALSE,,FALSE,TRUE,1202
+18,1831,MOBILE_DEVICE_SETTINGS_ALL,Full control of settings for Mobile Devices,FALSE,,FALSE,FALSE,1200
+18,1832,MOBILE_DEVICE_SETTINGS_VIEW,Read-Only for Mobile Devices,TRUE,1831,FALSE,FALSE,1200
+23,2302,MSP_BACKUP_DASHBOARD_ALL,Access to the N-able Backup Dashboard,FALSE,,FALSE,FALSE,2111
+23,2303,MSP_BACKUP_PASSPHRASE_VIEW,Allow access to the N-able Backup device passphrase,TRUE,,FALSE,FALSE,2112
+23,2301,MSP_BACKUP_PROFILES_ALL,Full control of N-able Backup Profiles,FALSE,,FALSE,TRUE,2110
+11,1102,MY_LINKS_ALL,Allowed to manage My Links,FALSE,,FALSE,FALSE,1026
+11,1101,MY_LINKS_VIEW,Allowed to view My Links,TRUE,1102,FALSE,FALSE,1026
+12,1204,NCENTRAL_ADMIN_TOOLS_ALL,"Full control over network/mail setup, disk tools and other server tools",FALSE,,TRUE,TRUE,1034
+12,1201,NCENTRAL_BACKUP_ALL,Full control over backing-up and restoring N-Central,FALSE,,TRUE,TRUE,1031
+12,1205,NCENTRAL_CERTIFICATE_ALL,Full control over N-central certificates,FALSE,,TRUE,TRUE,1035
+12,1202,NCENTRAL_DEFAULTS_ALL,"Full control over everything in system defaults, regardless of area it belongs to",FALSE,,FALSE,TRUE,1032
+14,1111,NCENTRAL_INSTALLERS_DOWNLOAD_ALL,Allowed to download N-central Installers,FALSE,,FALSE,TRUE,1401
+12,1208,NCENTRAL_INTEGRATION_MANAGEMENT,Full control of the Integration Management,FALSE,,FALSE,FALSE,1060
+27,923,NCENTRAL_REPORTS_ADVANCED_ALL,Allow to manage advanced reports,FALSE,,FALSE,FALSE,1062
+27,922,NCENTRAL_REPORTS_ADVANCED_VIEW,Allow to view advanced reports,TRUE,923,FALSE,FALSE,1062
+9,901,NCENTRAL_REPORTS_ALL,Run reports in the N-Central UI in the web browser,FALSE,,FALSE,FALSE,1023
+9,902,NCENTRAL_REPORTS_CONTROL_ALL,Allow enabling and disabling reports.,FALSE,,FALSE,TRUE,1024
+27,921,NCENTRAL_REPORTS_DATA_EXPORT,Allow enabling and disabling data export for reports,FALSE,,FALSE,TRUE,1061
+11,1203,NCENTRAL_SUPPORT_TOOLS_ALL,"Full control over logs, code drops, session timeout and other support tools",FALSE,,FALSE,TRUE,1033
+11,1106,NCENTRAL_UPGRADE_FAIL_MESSAGE,Allowed to see upgrade failed message when logging-in after a faied upgrade attempt of N-Central,FALSE,,FALSE,TRUE,1030
+12,1206,NETPATH_ALL,Full control of NetPath,FALSE,,FALSE,FALSE,2114
+12,1207,NETPATH_VIEW,Read-Only for NetPath,TRUE,1206,FALSE,FALSE,2114
+16,1604,NOTIFICATION_GLOBAL_CONTROL_ALL,Full control over notifications being sent.,FALSE,,FALSE,TRUE,1043
+16,1602,NOTIFICATION_PROFILES_ALL,Full control over notification profiles,FALSE,,FALSE,TRUE,1042
+16,1603,NOTIFICATION_PROFILES_VIEW,Read-only permission to view notification profiles.,TRUE,1602,FALSE,TRUE,1042
+16,1601,NOTIFICATION_TEMPLATES_ALL,Full control over notification templates,FALSE,,FALSE,TRUE,1041
+16,1605,NOTIFICATIONS_SOFTWARE_UPGRADES_ALL,Full control over notifications on software upgrades.,FALSE,,FALSE,TRUE,1044
+5,501,PATCH_APPROVAL_ALL,Allowed to configure Patch Approvals,FALSE,,FALSE,TRUE,1011
+5,503,PATCH_CONFIGURATION_ALL,Allowed to configure Patch,FALSE,,FALSE,TRUE,1012
+21,2106,PROPERTY_LOCK_ALL,full control to un/lock remote control properties,FALSE,,FALSE,TRUE,2106
+19,1901,PSA_INTEGRATION_ALL,Full control over PSA Integration,FALSE,,FALSE,TRUE,1054
+4,2601,REGISTRATION_TOKENS_ALL,Allow to manage Registration Tokens,FALSE,,FALSE,FALSE,2600
+21,2102,REMOTE_CONTROL_CUSTOM_ALL,permission to use custom remote control,FALSE,,FALSE,FALSE,2102
+21,2103,REMOTE_CONTROL_MSP_CONNECT_ALL,permission to use Take Control remote control,FALSE,,FALSE,FALSE,2103
+21,2104,REMOTE_CONTROL_REMOTE_DESKTOP_ALL,permission to use Remote Desktop,FALSE,,FALSE,FALSE,2104
+21,2101,REMOTE_CONTROL_SETTINGS_ALL,full control over remote control settings,FALSE,,FALSE,FALSE,2101
+21,2108,REMOTE_CONTROL_SSH_ALL,permission to use SSH Remote Control,FALSE,,FALSE,FALSE,2108
+21,2109,REMOTE_CONTROL_TELNET_ALL,permission to use Telnet Remote Control,FALSE,,FALSE,FALSE,2109
+21,2105,REMOTE_CONTROL_WEB_ALL,permission to use Web Remote Control,FALSE,,FALSE,FALSE,2105
+8,801,REPORT_MANAGER_ADMINISTRATION_ALL,Access to Report Manager Administration Console,FALSE,,FALSE,TRUE,1021
+8,802,REPORT_MANAGER_ALL,Access to Report Manager Interface,FALSE,,FALSE,FALSE,1022
+2,203,ROLES_ALL,Allow to manage roles,FALSE,,FALSE,TRUE,2900
+2,204,ROLES_VIEW,Allow to view roles,TRUE,203,FALSE,TRUE,2900
+11,1104,RSS_VIEW,Allowed to view RSS,TRUE,,FALSE,FALSE,1028
+22,1853,SAAS_DEVICE_MANAGEMENT_ADD,Add management of SAAS Devices,FALSE,,FALSE,TRUE,1301
+22,1854,SAAS_DEVICE_MANAGEMENT_DELETE,Delete management of SAAS Devices,FALSE,,FALSE,TRUE,1302
+22,1851,SAAS_DEVICE_SETTINGS_ALL,Full control of settings for SAAS Devices,FALSE,,FALSE,FALSE,1300
+22,1852,SAAS_DEVICE_SETTINGS_VIEW,Read-Only for SAAS Devices,TRUE,1851,FALSE,FALSE,1300
+6,601,SCHEDULED_TASKS_ALL,Full control over Scheduled Tasks,FALSE,,FALSE,TRUE,1013
+6,605,SCHEDULED_TASKS_FILE_REPOSITORY_ALL,Full control over Task Repository,FALSE,,FALSE,TRUE,1015
+6,606,SCHEDULED_TASKS_FILE_REPOSITORY_VIEW,Allowed to view Task Repository,TRUE,605,FALSE,TRUE,1015
+7,711,SECURITY_MANAGER_DISK_ENCRYPTION_RECOVERY_KEY,Full control of Disk Encryption Manager (Recovery Key Management) for Security Manager,FALSE,,FALSE,FALSE,1058
+7,706,SECURITY_MANAGER_EVENTS_ALL,Full control over SM Events,FALSE,,FALSE,TRUE,1018
+7,705,SECURITY_MANAGER_EVENTS_VIEW,Allowed to manage SM Events,TRUE,706,FALSE,TRUE,1018
+7,708,SECURITY_MANAGER_EXCLUSIONS_ALL,Full control over Exclusions,FALSE,,FALSE,TRUE,1019
+7,707,SECURITY_MANAGER_EXCLUSIONS_VIEW,Allowed to manage SM Exclusions,TRUE,708,FALSE,TRUE,1019
+7,702,SECURITY_MANAGER_PROFILES_ALL,Full control over SM Profiless,FALSE,,FALSE,TRUE,1016
+7,701,SECURITY_MANAGER_PROFILES_VIEW,Allowed to view SM Profiless,TRUE,702,FALSE,TRUE,1016
+7,704,SECURITY_MANAGER_QUARANTINE_ALL,Full control over SM Quarantine,FALSE,,FALSE,TRUE,1017
+7,703,SECURITY_MANAGER_QUARANTINE_VIEW,Allowed to manage SM Quarantine,TRUE,704,FALSE,TRUE,1017
+7,712,SECURITY_MANAGER_RECOVERY_KEY_REPORT,Access to (ability to generate) the Recovery Key Report in Disk Encryption Manager for Security Manager,FALSE,,FALSE,FALSE,1059
+7,710,SECURITY_MANAGER_UPDATE_SERVERS_ALL,Full control over SM Update Servers,FALSE,,FALSE,TRUE,1020
+7,709,SECURITY_MANAGER_UPDATE_SERVERS_VIEW,Allowed to view AV Update Servers,TRUE,710,FALSE,TRUE,1020
+17,1703,SERVICE_ALL,Full control over service instantiation/configuration on devices,FALSE,,FALSE,TRUE,1047
+17,1702,SERVICE_CONTROL_ALL,Permission to enable/diable services.,FALSE,,FALSE,TRUE,1046
+17,1706,SERVICE_TEMPLATES_ALL,Full control over service templates.,FALSE,,FALSE,TRUE,1049
+17,1707,SERVICE_TEMPLATES_VIEW,Allowed to view service templates.,TRUE,1706,FALSE,TRUE,1049
+17,1704,SERVICE_VIEW,Allowed to view service instantiation/configuration on devices,TRUE,1703,FALSE,FALSE,1047
+12,2121,SYSTEM_SETTINGS_ALL,Allow to access System Settings,FALSE,,FALSE,FALSE,2120
+14,1105,THIRD_PARTY_SOFTWARE_DOWNLOAD_ALL,Allowed to download Third-party Software,FALSE,,FALSE,TRUE,1029
+19,1902,TICKETING_ALL,permission to manage PSA tickets,FALSE,1901,FALSE,FALSE,1055
+12,1012,TOPOLOGY_JOBS_ALL,Allowed full control over topology jobs,FALSE,,FALSE,TRUE,2115
+12,1011,TOPOLOGY_JOBS_VIEW,Allowed to view topology jobs,TRUE,1012,FALSE,TRUE,2115
+21,4001,TWO_WAY_CHAT_ALL,Allow access to the Two Way Chat feature,FALSE,,FALSE,FALSE,4000
+2,201,USERS_ALL,Full control over User Accounts,FALSE,,FALSE,TRUE,1002
+2,202,USERS_VIEW,Allowed to view User Account,TRUE,201,FALSE,TRUE,1002

@@ -1,0 +1,440 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><Policy ID="cd1fd388-1dec-4039-92fc-0df319dde0cf" Name="Sophos Endpoint Monitoring" Description="TW9uaXRvcnMgU29waG9zIEVuZHBvaW50" Version="2.10.0.19" RemoteCategory="0" ExecutionType="Local" MinimumPSVersionRequired="0.0.0">
+  <Object ID="{3cd270d7-a618-42f8-9847-ddb87eb80630}" Type="{B6FA6D8B-EEAA-47A6-8463-7F9A4F5BBB6E}" Data="&lt;xml&gt;&lt;OutputParameters&gt;&lt;Parameter ParameterName=&quot;outEndpointHealthStatus&quot; Label=&quot;Endpoint Health Status&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outEndpointHealthStatus&quot; /&gt;&lt;Parameter ParameterName=&quot;outThreatProtectionStatus&quot; Label=&quot;Threat Protection Status&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outThreatProtectionStatus&quot; /&gt;&lt;Parameter ParameterName=&quot;outThreatCount&quot; Label=&quot;Threat Count&quot; ParameterType=&quot;number&quot; Value=&quot;Run PowerShell Script.outThreatCount&quot; /&gt;&lt;Parameter ParameterName=&quot;outAdminIsolation&quot; Label=&quot;Admin Isolation&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outAdminIsolation&quot; /&gt;&lt;Parameter ParameterName=&quot;outAdaptiveAttackProtection&quot; Label=&quot;Adaptive Attack Protection&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outAdaptiveAttackProtection&quot; /&gt;&lt;Parameter ParameterName=&quot;outBehavioralIsolation&quot; Label=&quot;Behavioral Isolation&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outBehavioralIsolation&quot; /&gt;&lt;Parameter ParameterName=&quot;outSyncSecStatus&quot; Label=&quot;SyncSec Status&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outSyncSecStatus&quot; /&gt;&lt;Parameter ParameterName=&quot;outSoftwareStatus&quot; Label=&quot;Software Status&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outSoftwareStatus&quot; /&gt;&lt;Parameter ParameterName=&quot;outCommunicationStatus&quot; Label=&quot;Communication Status&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outCommunicationStatus&quot; /&gt;&lt;Parameter ParameterName=&quot;outOperationalStatus&quot; Label=&quot;Operational Status&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outOperationalStatus&quot; /&gt;&lt;Parameter ParameterName=&quot;outUpdatingStatus&quot; Label=&quot;Updating Status&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outUpdatingStatus&quot; /&gt;&lt;Parameter ParameterName=&quot;outDownloadStatus&quot; Label=&quot;Download Status&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outDownloadStatus&quot; /&gt;&lt;Parameter ParameterName=&quot;outInstallStatus&quot; Label=&quot;Install Status&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outInstallStatus&quot; /&gt;&lt;Parameter ParameterName=&quot;outRebootRequired&quot; Label=&quot;Reboot Required&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outRebootRequired&quot; /&gt;&lt;Parameter ParameterName=&quot;outSystemHealthStatus&quot; Label=&quot;System Health Status&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outSystemHealthStatus&quot; /&gt;&lt;Parameter ParameterName=&quot;outHardwareStatus&quot; Label=&quot;Hardware Status&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outHardwareStatus&quot; /&gt;&lt;Parameter ParameterName=&quot;outSecurityProductsStatus&quot; Label=&quot;Security Products Status&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outSecurityProductsStatus&quot; /&gt;&lt;Parameter ParameterName=&quot;outLastSystemUpdate&quot; Label=&quot;Last System Update&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outLastSystemUpdate&quot; /&gt;&lt;Parameter ParameterName=&quot;outDaysSinceLastUpdate&quot; Label=&quot;Days Since Last Update&quot; ParameterType=&quot;number&quot; Value=&quot;Run PowerShell Script.outDaysSinceLastUpdate&quot; /&gt;&lt;Parameter ParameterName=&quot;outCoreAgentVersion&quot; Label=&quot;Core Agent Version&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outCoreAgentVersion&quot; /&gt;&lt;Parameter ParameterName=&quot;outInterceptXVersion&quot; Label=&quot;InterceptX Version&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outInterceptXVersion&quot; /&gt;&lt;Parameter ParameterName=&quot;outDeviceEncryptionVersion&quot; Label=&quot;Device Encryption Version&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outDeviceEncryptionVersion&quot; /&gt;&lt;Parameter ParameterName=&quot;outAVSophosInterceptX&quot; Label=&quot;AV Sophos InterceptX&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outAVSophosInterceptX&quot; /&gt;&lt;Parameter ParameterName=&quot;outAVWindowsDefender&quot; Label=&quot;AV Windows Defender&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outAVWindowsDefender&quot; /&gt;&lt;Parameter ParameterName=&quot;outFWSophosInterceptX&quot; Label=&quot;FW Sophos InterceptX&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outFWSophosInterceptX&quot; /&gt;&lt;Parameter ParameterName=&quot;outFWWindowsFirewall&quot; Label=&quot;FW Windows Firewall&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outFWWindowsFirewall&quot; /&gt;&lt;Parameter ParameterName=&quot;outDriverStatus&quot; Label=&quot;Driver Status&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outDriverStatus&quot; /&gt;&lt;Parameter ParameterName=&quot;outProcessStatus&quot; Label=&quot;Process Status&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outProcessStatus&quot; /&gt;&lt;Parameter ParameterName=&quot;outServiceStatus&quot; Label=&quot;Service Status&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outServiceStatus&quot; /&gt;&lt;Parameter ParameterName=&quot;outRunningDrivers&quot; Label=&quot;Running Drivers&quot; ParameterType=&quot;number&quot; Value=&quot;Run PowerShell Script.outRunningDrivers&quot; /&gt;&lt;Parameter ParameterName=&quot;outRunningProcesses&quot; Label=&quot;Running Processes&quot; ParameterType=&quot;number&quot; Value=&quot;Run PowerShell Script.outRunningProcesses&quot; /&gt;&lt;Parameter ParameterName=&quot;outRunningServices&quot; Label=&quot;Running Services&quot; ParameterType=&quot;number&quot; Value=&quot;Run PowerShell Script.outRunningServices&quot; /&gt;&lt;Parameter ParameterName=&quot;outCentralPollServerStatus&quot; Label=&quot;Central Poll Server Status&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outCentralPollServerStatus&quot; /&gt;&lt;Parameter ParameterName=&quot;outCentralPushServerStatus&quot; Label=&quot;Central Push Server Status&quot; ParameterType=&quot;string&quot; Value=&quot;Run PowerShell Script.outCentralPushServerStatus&quot; /&gt;&lt;/OutputParameters&gt;&lt;/xml&gt;" />
+  <LinkManager xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.datacontract.org/2004/07/PolicyExecutor">
+    <hashset xmlns:d2p1="http://schemas.datacontract.org/2004/07/System">
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outEndpointHealthStatus</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outEndpointHealthStatus</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outThreatProtectionStatus</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outThreatProtectionStatus</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outThreatCount</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outThreatCount</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outAdminIsolation</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outAdminIsolation</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outAdaptiveAttackProtection</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outAdaptiveAttackProtection</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outBehavioralIsolation</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outBehavioralIsolation</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outSyncSecStatus</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outSyncSecStatus</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outSoftwareStatus</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outSoftwareStatus</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outCommunicationStatus</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outCommunicationStatus</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outOperationalStatus</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outOperationalStatus</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outUpdatingStatus</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outUpdatingStatus</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outDownloadStatus</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outDownloadStatus</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outInstallStatus</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outInstallStatus</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outRebootRequired</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outRebootRequired</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outSystemHealthStatus</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outSystemHealthStatus</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outHardwareStatus</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outHardwareStatus</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outSecurityProductsStatus</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outSecurityProductsStatus</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outLastSystemUpdate</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outLastSystemUpdate</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outDaysSinceLastUpdate</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outDaysSinceLastUpdate</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outCoreAgentVersion</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outCoreAgentVersion</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outInterceptXVersion</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outInterceptXVersion</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outDeviceEncryptionVersion</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outDeviceEncryptionVersion</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outAVSophosInterceptX</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outAVSophosInterceptX</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outAVWindowsDefender</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outAVWindowsDefender</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outFWSophosInterceptX</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outFWSophosInterceptX</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outFWWindowsFirewall</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outFWWindowsFirewall</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outDriverStatus</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outDriverStatus</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outProcessStatus</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outProcessStatus</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outServiceStatus</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outServiceStatus</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outRunningDrivers</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outRunningDrivers</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outRunningProcesses</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outRunningProcesses</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outRunningServices</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outRunningServices</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outCentralPollServerStatus</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outCentralPollServerStatus</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+      <d2p1:TupleOfstringstringstringstring>
+        <d2p1:m_Item1>96e4f01c-b057-4e59-bcef-e8196e2e819c.outCentralPushServerStatus</d2p1:m_Item1>
+        <d2p1:m_Item2>OutputObject</d2p1:m_Item2>
+        <d2p1:m_Item3></d2p1:m_Item3>
+        <d2p1:m_Item4>outCentralPushServerStatus</d2p1:m_Item4>
+      </d2p1:TupleOfstringstringstringstring>
+    </hashset>
+  </LinkManager>
+  <Diagnostics OriginalVersion="2.98.1.2" />
+  <Activity mc:Ignorable="sads sap" x:Class="Policy Builder" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:mva="clr-namespace:Microsoft.VisualBasic.Activities;assembly=System.Activities" xmlns:p="clr-namespace:PolicyExecutor;assembly=PolicyExecutionEngine" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:sads="http://schemas.microsoft.com/netfx/2010/xaml/activities/debugger" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=mscorlib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <x:Members>
+      <x:Property Name="PolicyGUID" Type="InArgument(x:String)" />
+    </x:Members>
+    <sap:VirtualizedContainerService.HintSize>504,745</sap:VirtualizedContainerService.HintSize>
+    <mva:VisualBasic.Settings>Assembly references and imported namespaces serialized as XML namespaces</mva:VisualBasic.Settings>
+    <p:PolicySequence DisplayName="Policy Builder" sap:VirtualizedContainerService.HintSize="504,745" mva:VisualBasic.Settings="Assembly references and imported namespaces serialized as XML namespaces">
+      <p:PolicySequence.Activities>
+        <p:RunPowerShellScript AssemblyName="PolicyExecutionEngine, Version=2.98.1.2, Culture=neutral, PublicKeyToken=null" DisplayName="Run PowerShell Script" sap:VirtualizedContainerService.HintSize="468,522" Moniker="96e4f01c-b057-4e59-bcef-e8196e2e819c" OutPut_64="[RunPowerShellScript_OutPut_64]" Result="[RunPowerShellScript_Result]" ResultString="[RunPowerShellScript_ResultString]" Results_x64="[RunPowerShellScript_Results_x64]" RunAsCurrentLoggedOnUser="False" ScriptExecutionMethod="ExecuteDebug" TypeName="RunPowerShellScript" genArgEvent="fa86ea76-f023-4861-80df-ddf7d0e4f743" m_bTextLinkChange="False" script="PAAjAA0ACgAuAFMAWQBOAE8AUABTAEkAUwANAAoAIAAgAFMAbwBwAGgAbwBzACAARQBuAGQAcABvAGkAbgB0ACAASABlAGEAbAB0AGgAIABNAG8AbgBpAHQAbwByACAAKABOAC0AYwBlAG4AdAByAGEAbAAgAEYAbABhAHQAIABKAFMATwBOACkADQAKAC4ARABFAFMAQwBSAEkAUABUAEkATwBOAA0ACgAgACAAUgB1AG4AcwAgAFMAbwBwAGgAbwBzAEkAbgB0AGUAcgBjAGUAcAB0AFgAQwBMAEkAIABhAG4AZAAgAG8AdQB0AHAAdQB0AHMAIABhACAAZgBsAGEAdAB0AGUAbgBlAGQAIABKAFMATwBOACAAcwB1AG0AbQBhAHIAeQAgACgAZABlAHAAdABoACAAMQApAC4ADQAKACAAIABEAGUAcwBpAGcAbgBlAGQAIABmAG8AcgAgAE4ALQBjAGUAbgB0AHIAYQBsACAAYwB1AHMAdABvAG0AIABzAGUAcgB2AGkAYwBlACAAbQBvAG4AaQB0AG8AcgBzAC4ADQAKACAAIABPAG4AbAB5ACAAcwBoAG8AdwBzACAAUwBvAHAAaABvAHMAIABJAG4AdABlAHIAYwBlAHAAdAAgAFgAIABhAG4AZAAgAFcAaQBuAGQAbwB3AHMAIABEAGUAZgBlAG4AZABlAHIAIABwAHIAbwBkAHUAYwB0AHMALgANAAoAIwA+AA0ACgANAAoAJAB0AGkAbQBlAHMAdABhAG0AcAAgAD0AIABHAGUAdAAtAEQAYQB0AGUAIAAtAEYAbwByAG0AYQB0ACAAIgB5AHkAeQB5AC0ATQBNAC0AZABkACAASABIADoAbQBtADoAcwBzACIADQAKACQAYwBsAGkAUABhAHQAaAAgAD0AIAAiAEMAOgBcAFAAcgBvAGcAcgBhAG0AIABGAGkAbABlAHMAXABTAG8AcABoAG8AcwBcAEUAbgBkAHAAbwBpAG4AdAAgAEQAZQBmAGUAbgBzAGUAXABTAG8AcABoAG8AcwBJAG4AdABlAHIAYwBlAHAAdABYAEMATABJAC4AZQB4AGUAIgANAAoADQAKAGkAZgAgACgALQBuAG8AdAAgACgAVABlAHMAdAAtAFAAYQB0AGgAIAAkAGMAbABpAFAAYQB0AGgAKQApACAAewANAAoAIAAgACAAIABXAHIAaQB0AGUALQBIAG8AcwB0ACAAIgB7ACIAIgBFAHIAcgBvAHIAIgAiADoAIgAiAFMAbwBwAGgAbwBzAEkAbgB0AGUAcgBjAGUAcAB0AFgAQwBMAEkAIABuAG8AdAAgAGYAbwB1AG4AZAAiACIALAAiACIAVABpAG0AZQBzAHQAYQBtAHAAIgAiADoAIgAiACQAdABpAG0AZQBzAHQAYQBtAHAAIgAiAH0AIgANAAoAIAAgACAAIABlAHgAaQB0ACAAMwANAAoAfQANAAoADQAKAHQAcgB5ACAAewANAAoAIAAgACAAIAAkAHAAcwBpACAAPQAgAE4AZQB3AC0ATwBiAGoAZQBjAHQAIABTAHkAcwB0AGUAbQAuAEQAaQBhAGcAbgBvAHMAdABpAGMAcwAuAFAAcgBvAGMAZQBzAHMAUwB0AGEAcgB0AEkAbgBmAG8ADQAKACAAIAAgACAAJABwAHMAaQAuAEYAaQBsAGUATgBhAG0AZQAgAD0AIAAkAGMAbABpAFAAYQB0AGgADQAKACAAIAAgACAAJABwAHMAaQAuAEEAcgBnAHUAbQBlAG4AdABzACAAPQAgACIAcQB1AGUAcgB5ACAAcwBvAGYAdAB3AGEAcgBlAG0AbwBuAGkAdABvAHIAIABhAGwAbAAgAC0ALQBqAHMAbwBuACIADQAKACAAIAAgACAAJABwAHMAaQAuAFIAZQBkAGkAcgBlAGMAdABTAHQAYQBuAGQAYQByAGQATwB1AHQAcAB1AHQAIAA9ACAAJAB0AHIAdQBlAA0ACgAgACAAIAAgACQAcABzAGkALgBSAGUAZABpAHIAZQBjAHQAUwB0AGEAbgBkAGEAcgBkAEUAcgByAG8AcgAgAD0AIAAkAHQAcgB1AGUADQAKACAAIAAgACAAJABwAHMAaQAuAFUAcwBlAFMAaABlAGwAbABFAHgAZQBjAHUAdABlACAAPQAgACQAZgBhAGwAcwBlAA0ACgAgACAAIAAgACQAcABzAGkALgBDAHIAZQBhAHQAZQBOAG8AVwBpAG4AZABvAHcAIAA9ACAAJAB0AHIAdQBlAA0ACgAgACAAIAAgAA0ACgAgACAAIAAgACQAcAByAG8AYwBlAHMAcwAgAD0AIABOAGUAdwAtAE8AYgBqAGUAYwB0ACAAUwB5AHMAdABlAG0ALgBEAGkAYQBnAG4AbwBzAHQAaQBjAHMALgBQAHIAbwBjAGUAcwBzAA0ACgAgACAAIAAgACQAcAByAG8AYwBlAHMAcwAuAFMAdABhAHIAdABJAG4AZgBvACAAPQAgACQAcABzAGkADQAKACAAIAAgACAAJABwAHIAbwBjAGUAcwBzAC4AUwB0AGEAcgB0ACgAKQAgAHwAIABPAHUAdAAtAE4AdQBsAGwADQAKACAAIAAgACAADQAKACAAIAAgACAAJABqAHMAbwBuACAAPQAgACQAcAByAG8AYwBlAHMAcwAuAFMAdABhAG4AZABhAHIAZABPAHUAdABwAHUAdAAuAFIAZQBhAGQAVABvAEUAbgBkACgAKQANAAoAIAAgACAAIAAkAHAAcgBvAGMAZQBzAHMALgBXAGEAaQB0AEYAbwByAEUAeABpAHQAKAApAA0ACgAgACAAIAAgAA0ACgAgACAAIAAgAGkAZgAgACgALQBuAG8AdAAgACQAagBzAG8AbgAgAC0AbwByACAAJABwAHIAbwBjAGUAcwBzAC4ARQB4AGkAdABDAG8AZABlACAALQBuAGUAIAAwACkAIAB7ACAAdABoAHIAbwB3ACAAIgBOAG8AIABkAGEAdABhACAAcgBlAHQAdQByAG4AZQBkACAAbwByACAAQwBMAEkAIABlAHIAcgBvAHIAIgAgAH0ADQAKACAAIAAgACAAJABkAGEAdABhACAAPQAgACQAagBzAG8AbgAgAHwAIABDAG8AbgB2AGUAcgB0AEYAcgBvAG0ALQBKAHMAbwBuAA0ACgB9ACAAYwBhAHQAYwBoACAAewANAAoAIAAgACAAIABXAHIAaQB0AGUALQBIAG8AcwB0ACAAIgB7ACIAIgBFAHIAcgBvAHIAIgAiADoAIgAiAEYAYQBpAGwAZQBkACAAdABvACAAcQB1AGUAcgB5ACAAUwBvAHAAaABvAHMASQBuAHQAZQByAGMAZQBwAHQAWABDAEwASQAiACIALAAiACIAVABpAG0AZQBzAHQAYQBtAHAAIgAiADoAIgAiACQAdABpAG0AZQBzAHQAYQBtAHAAIgAiAH0AIgANAAoAIAAgACAAIABlAHgAaQB0ACAAMwANAAoAfQANAAoADQAKACQAcwBtACAAIAAgACAAIAAgACAAPQAgACQAZABhAHQAYQAuAFMAbwBmAHQAdwBhAHIAZQBNAG8AbgBpAHQAbwByAGkAbgBnAA0ACgAkAHMAbwBmAHQAdwBhAHIAZQAgAD0AIAAkAHMAbQAuAHMAbwBmAHQAdwBhAHIAZQBfAGQAZQB0AGEAaQBsAHMADQAKACQAdABoAHIAZQBhAHQAIAAgACAAPQAgACQAcwBtAC4AdABoAHIAZQBhAHQAXwBkAGUAdABhAGkAbABzAA0ACgAkAHMAeQBzAHQAZQBtACAAIAAgAD0AIAAkAHMAbQAuAHMAeQBzAHQAZQBtAF8AZABlAHQAYQBpAGwAcwANAAoAJABzAHkAbgBjAHMAZQBjACAAIAA9ACAAJABzAG0ALgBzAHkAbgBjAHMAZQBjAF8AZABlAHQAYQBpAGwAcwANAAoADQAKACMAIAAtAC0ALQAgAFMAZQB0ACAAZABlAGYAYQB1AGwAdAAgAEEAVgAvAEYAaQByAGUAdwBhAGwAbAAgAHMAdABhAHQAZQBzACAALQAtAC0ADQAKACQAQQBWAFMAbwBwAGgAbwBzAEkAbgB0AGUAcgBjAGUAcAB0AFgAIAA9ACAAIgBvAGYAZgAiAA0ACgAkAEEAVgBXAGkAbgBkAG8AdwBzAEQAZQBmAGUAbgBkAGUAcgAgACAAPQAgACIAbwBmAGYAIgANAAoAJABGAFcAUwBvAHAAaABvAHMASQBuAHQAZQByAGMAZQBwAHQAWAAgAD0AIAAiAG8AZgBmACIADQAKACQARgBXAFcAaQBuAGQAbwB3AHMARgBpAHIAZQB3AGEAbABsACAAIAA9ACAAIgBvAGYAZgAiAA0ACgANAAoAIwAgAC0ALQAtACAATQBhAHAAIABkAGUAdABlAGMAdABlAGQAIABhAG4AdABpAHYAaQByAHUAcwAgAHAAcgBvAGQAdQBjAHQAcwAgAC0ALQAtAA0ACgBpAGYAIAAoACQAcwB5AHMAdABlAG0ALgBzAGUAYwB1AHIAaQB0AHkAXwBwAHIAbwBkAHUAYwB0AHMALgBhAG4AdABpAHYAaQByAHUAcwBfAGQAZQB0AGEAaQBsAHMAKQAgAHsADQAKACAAIAAgACAAZgBvAHIAZQBhAGMAaAAgACgAJABhAHYAIABpAG4AIAAkAHMAeQBzAHQAZQBtAC4AcwBlAGMAdQByAGkAdAB5AF8AcAByAG8AZAB1AGMAdABzAC4AYQBuAHQAaQB2AGkAcgB1AHMAXwBkAGUAdABhAGkAbABzACkAIAB7AA0ACgAgACAAIAAgACAAIAAgACAAcwB3AGkAdABjAGgAIAAtAFIAZQBnAGUAeAAgACgAJABhAHYALgBuAGEAbQBlACkAIAB7AA0ACgAgACAAIAAgACAAIAAgACAAIAAgACAAIAAiAEkAbgB0AGUAcgBjAGUAcAB0ACIAIAB7ACAAJABBAFYAUwBvAHAAaABvAHMASQBuAHQAZQByAGMAZQBwAHQAWAAgAD0AIAAkAGEAdgAuAHMAdABhAHQAZQAgAH0ADQAKACAAIAAgACAAIAAgACAAIAAgACAAIAAgACIARABlAGYAZQBuAGQAZQByACIAIAAgAHsAIAAkAEEAVgBXAGkAbgBkAG8AdwBzAEQAZQBmAGUAbgBkAGUAcgAgACAAPQAgACQAYQB2AC4AcwB0AGEAdABlACAAfQANAAoAIAAgACAAIAAgACAAIAAgAH0ADQAKACAAIAAgACAAfQANAAoAfQANAAoADQAKACMAIAAtAC0ALQAgAE0AYQBwACAAZABlAHQAZQBjAHQAZQBkACAAZgBpAHIAZQB3AGEAbABsACAAcAByAG8AZAB1AGMAdABzACAALQAtAC0ADQAKAGkAZgAgACgAJABzAHkAcwB0AGUAbQAuAHMAZQBjAHUAcgBpAHQAeQBfAHAAcgBvAGQAdQBjAHQAcwAuAGYAaQByAGUAdwBhAGwAbABfAGQAZQB0AGEAaQBsAHMAKQAgAHsADQAKACAAIAAgACAAZgBvAHIAZQBhAGMAaAAgACgAJABmAHcAIABpAG4AIAAkAHMAeQBzAHQAZQBtAC4AcwBlAGMAdQByAGkAdAB5AF8AcAByAG8AZAB1AGMAdABzAC4AZgBpAHIAZQB3AGEAbABsAF8AZABlAHQAYQBpAGwAcwApACAAewANAAoAIAAgACAAIAAgACAAIAAgAHMAdwBpAHQAYwBoACAALQBSAGUAZwBlAHgAIAAoACQAZgB3AC4AbgBhAG0AZQApACAAewANAAoAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIgBJAG4AdABlAHIAYwBlAHAAdAAiACAAewAgACQARgBXAFMAbwBwAGgAbwBzAEkAbgB0AGUAcgBjAGUAcAB0AFgAIAA9ACAAJABmAHcALgBzAHQAYQB0AGUAIAB9AA0ACgAgACAAIAAgACAAIAAgACAAIAAgACAAIAAiAFcAaQBuAGQAbwB3AHMAIgAgACAAIAB7ACAAJABGAFcAVwBpAG4AZABvAHcAcwBGAGkAcgBlAHcAYQBsAGwAIAAgAD0AIAAkAGYAdwAuAHMAdABhAHQAZQAgAH0ADQAKACAAIAAgACAAIAAgACAAIAB9AA0ACgAgACAAIAAgAH0ADQAKAH0ADQAKAA0ACgAjACAALQAtAC0AIABDAGEAbABjAHUAbABhAHQAZQAgAGQAYQB5AHMAIABzAGkAbgBjAGUAIABsAGEAcwB0ACAAcwB5AHMAdABlAG0AIAB1AHAAZABhAHQAZQAgAC0ALQAtAA0ACgAkAGQAYQB5AHMAUwBpAG4AYwBlAFUAcABkAGEAdABlACAAPQAgACQAbgB1AGwAbAANAAoAaQBmACAAKAAkAHMAeQBzAHQAZQBtAC4AbwBzAF8AYQBzAHMAZQBzAHMAbQBlAG4AdAAuAGwAYQBzAHQAXwBzAHkAcwB0AGUAbQBfAHUAcABkAGEAdABlACkAIAB7AA0ACgAgACAAIAAgAHQAcgB5ACAAewANAAoAIAAgACAAIAAgACAAIAAgACQAbABhAHMAdABVAHAAZABhAHQAZQBEAGEAdABlACAAPQAgAFsARABhAHQAZQBUAGkAbQBlAF0AOgA6AFAAYQByAHMAZQAoACQAcwB5AHMAdABlAG0ALgBvAHMAXwBhAHMAcwBlAHMAcwBtAGUAbgB0AC4AbABhAHMAdABfAHMAeQBzAHQAZQBtAF8AdQBwAGQAYQB0AGUAKQANAAoAIAAgACAAIAAgACAAIAAgACQAZABhAHkAcwBTAGkAbgBjAGUAVQBwAGQAYQB0AGUAIAA9ACAAWwBNAGEAdABoAF0AOgA6AFIAbwB1AG4AZAAoACgAKABHAGUAdAAtAEQAYQB0AGUAKQAgAC0AIAAkAGwAYQBzAHQAVQBwAGQAYQB0AGUARABhAHQAZQApAC4AVABvAHQAYQBsAEQAYQB5AHMALAAgADAAKQANAAoAIAAgACAAIAB9ACAAYwBhAHQAYwBoACAAewANAAoAIAAgACAAIAAgACAAIAAgACQAZABhAHkAcwBTAGkAbgBjAGUAVQBwAGQAYQB0AGUAIAA9ACAAJABuAHUAbABsAA0ACgAgACAAIAAgAH0ADQAKAH0ADQAKAA0ACgAjACAALQAtAC0AIABCAHUAaQBsAGQAIABmAGwAYQB0ACAAcgBlAHMAdQBsAHQAIABvAGIAagBlAGMAdAAgAC0ALQAtAA0ACgAkAHIAZQBzAHUAbAB0ACAAPQAgAFsAbwByAGQAZQByAGUAZABdAEAAewANAAoAIAAgACAAIABFAG4AZABwAG8AaQBuAHQASABlAGEAbAB0AGgAUwB0AGEAdAB1AHMAIAAgACAAIAAgAD0AIAAkAHMAbQAuAG8AdgBlAHIAYQBsAGwAXwBlAG4AZABwAG8AaQBuAHQAXwBhAHMAcwBlAHMAcwBtAGUAbgB0AA0ACgAgACAAIAAgAFQAaAByAGUAYQB0AFAAcgBvAHQAZQBjAHQAaQBvAG4AUwB0AGEAdAB1AHMAIAAgACAAPQAgACQAdABoAHIAZQBhAHQALgBvAHYAZQByAGEAbABsAF8AdABoAHIAZQBhAHQAXwBhAHMAcwBlAHMAcwBtAGUAbgB0AA0ACgAgACAAIAAgAFQAaAByAGUAYQB0AEMAbwB1AG4AdAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAPQAgACQAdABoAHIAZQBhAHQALgB0AGgAcgBlAGEAdAANAAoAIAAgACAAIABBAGQAbQBpAG4ASQBzAG8AbABhAHQAaQBvAG4AIAAgACAAIAAgACAAIAAgACAAIAAgAD0AIAAkAHQAaAByAGUAYQB0AC4AYQBkAG0AaQBuAF8AaQBzAG8AbABhAHQAaQBvAG4ADQAKACAAIAAgACAAQQBkAGEAcAB0AGkAdgBlAEEAdAB0AGEAYwBrAFAAcgBvAHQAZQBjAHQAaQBvAG4AIAA9ACAAJAB0AGgAcgBlAGEAdAAuAGEAZABhAHAAdABpAHYAZQBfAGEAdAB0AGEAYwBrAF8AcAByAG8AdABlAGMAdABpAG8AbgANAAoAIAAgACAAIABCAGUAaABhAHYAaQBvAHIAYQBsAEkAcwBvAGwAYQB0AGkAbwBuACAAIAAgACAAIAAgAD0AIAAkAHQAaAByAGUAYQB0AC4AYgBlAGgAYQB2AGkAbwByAGEAbABfAGkAcwBvAGwAYQB0AGkAbwBuAA0ACgAgACAAIAAgAFMAeQBuAGMAUwBlAGMAUwB0AGEAdAB1AHMAIAAgACAAIAAgACAAIAAgACAAIAAgACAAPQAgACQAcwB5AG4AYwBzAGUAYwAuAG8AdgBlAHIAYQBsAGwAXwBzAHkAbgBjAHMAZQBjAF8AYQBzAHMAZQBzAHMAbQBlAG4AdAANAAoAIAAgACAAIABTAG8AZgB0AHcAYQByAGUAUwB0AGEAdAB1AHMAIAAgACAAIAAgACAAIAAgACAAIAAgAD0AIAAkAHMAbwBmAHQAdwBhAHIAZQAuAG8AdgBlAHIAYQBsAGwAXwBzAG8AZgB0AHcAYQByAGUAXwBhAHMAcwBlAHMAcwBtAGUAbgB0AA0ACgAgACAAIAAgAEMAbwBtAG0AdQBuAGkAYwBhAHQAaQBvAG4AUwB0AGEAdAB1AHMAIAAgACAAIAAgACAAPQAgACQAcwBvAGYAdAB3AGEAcgBlAC4AYwBvAG0AbQB1AG4AaQBjAGEAdABpAG8AbgBfAGQAZQB0AGEAaQBsAHMALgBjAG8AbQBtAHUAbgBpAGMAYQB0AGkAbwBuAF8AYQBzAHMAZQBzAHMAbQBlAG4AdAANAAoAIAAgACAAIABPAHAAZQByAGEAdABpAG8AbgBhAGwAUwB0AGEAdAB1AHMAIAAgACAAIAAgACAAIAAgAD0AIAAkAHMAbwBmAHQAdwBhAHIAZQAuAG8AcABlAHIAYQB0AGkAbwBuAGEAbABfAGQAZQB0AGEAaQBsAHMALgBvAHAAZQByAGEAdABpAG8AbgBhAGwAXwBhAHMAcwBlAHMAcwBtAGUAbgB0AA0ACgAgACAAIAAgAFUAcABkAGEAdABpAG4AZwBTAHQAYQB0AHUAcwAgACAAIAAgACAAIAAgACAAIAAgACAAPQAgACQAcwBvAGYAdAB3AGEAcgBlAC4AdQBwAGQAYQB0AGkAbgBnAF8AZABlAHQAYQBpAGwAcwAuAHUAcABkAGEAdABpAG4AZwBfAGEAcwBzAGUAcwBzAG0AZQBuAHQADQAKACAAIAAgACAARABvAHcAbgBsAG8AYQBkAFMAdABhAHQAdQBzACAAIAAgACAAIAAgACAAIAAgACAAIAA9ACAAJABzAG8AZgB0AHcAYQByAGUALgB1AHAAZABhAHQAaQBuAGcAXwBkAGUAdABhAGkAbABzAC4AZABvAHcAbgBsAG8AYQBkAF8AcwB0AGEAdABlAA0ACgAgACAAIAAgAEkAbgBzAHQAYQBsAGwAUwB0AGEAdAB1AHMAIAAgACAAIAAgACAAIAAgACAAIAAgACAAPQAgACQAcwBvAGYAdAB3AGEAcgBlAC4AdQBwAGQAYQB0AGkAbgBnAF8AZABlAHQAYQBpAGwAcwAuAGkAbgBzAHQAYQBsAGwAXwBzAHQAYQB0AGUADQAKACAAIAAgACAAUgBlAGIAbwBvAHQAUgBlAHEAdQBpAHIAZQBkACAAIAAgACAAIAAgACAAIAAgACAAIAA9ACAAJABzAG8AZgB0AHcAYQByAGUALgB1AHAAZABhAHQAaQBuAGcAXwBkAGUAdABhAGkAbABzAC4AcgBlAGIAbwBvAHQAXwByAGUAcQB1AGkAcgBlAGQADQAKACAAIAAgACAAUwB5AHMAdABlAG0ASABlAGEAbAB0AGgAUwB0AGEAdAB1AHMAIAAgACAAIAAgACAAIAA9ACAAJABzAHkAcwB0AGUAbQAuAHMAeQBzAHQAZQBtAF8AYQBzAHMAZQBzAHMAbQBlAG4AdAANAAoAIAAgACAAIABIAGEAcgBkAHcAYQByAGUAUwB0AGEAdAB1AHMAIAAgACAAIAAgACAAIAAgACAAIAAgAD0AIAAkAHMAeQBzAHQAZQBtAC4AaABhAHIAZAB3AGEAcgBlAF8AcwBwAGUAYwBzAF8AYQBzAHMAZQBzAHMAbQBlAG4AdAANAAoAIAAgACAAIABTAGUAYwB1AHIAaQB0AHkAUAByAG8AZAB1AGMAdABzAFMAdABhAHQAdQBzACAAIAAgAD0AIAAkAHMAeQBzAHQAZQBtAC4AcwBlAGMAdQByAGkAdAB5AF8AcAByAG8AZAB1AGMAdABzAF8AYQBzAHMAZQBzAHMAbQBlAG4AdAANAAoAIAAgACAAIABMAGEAcwB0AFMAeQBzAHQAZQBtAFUAcABkAGEAdABlACAAIAAgACAAIAAgACAAIAAgAD0AIAAkAHMAeQBzAHQAZQBtAC4AbwBzAF8AYQBzAHMAZQBzAHMAbQBlAG4AdAAuAGwAYQBzAHQAXwBzAHkAcwB0AGUAbQBfAHUAcABkAGEAdABlAA0ACgAgACAAIAAgAEQAYQB5AHMAUwBpAG4AYwBlAEwAYQBzAHQAVQBwAGQAYQB0AGUAIAAgACAAIAAgACAAPQAgACQAZABhAHkAcwBTAGkAbgBjAGUAVQBwAGQAYQB0AGUADQAKACAAIAAgACAAQwBvAHIAZQBBAGcAZQBuAHQAVgBlAHIAcwBpAG8AbgAgACAAIAAgACAAIAAgACAAIAA9ACAAKAAkAHMAbwBmAHQAdwBhAHIAZQAuAHUAcABkAGEAdABpAG4AZwBfAGQAZQB0AGEAaQBsAHMALgBWAGUAcgBzAGkAbwBuAEkAbgBmAG8AIAB8ACAAVwBoAGUAcgBlAC0ATwBiAGoAZQBjAHQAIAB7ACAAJABfAC4AbgBhAG0AZQAgAC0AZQBxACAAIgBDAG8AcgBlACAAQQBnAGUAbgB0ACIAIAB9ACAAfAAgAFMAZQBsAGUAYwB0AC0ATwBiAGoAZQBjAHQAIAAtAEUAeABwAGEAbgBkAFAAcgBvAHAAZQByAHQAeQAgAFYAZQByAHMAaQBvAG4AIAAtAEUAcgByAG8AcgBBAGMAdABpAG8AbgAgAFMAaQBsAGUAbgB0AGwAeQBDAG8AbgB0AGkAbgB1AGUAKQANAAoAIAAgACAAIABJAG4AdABlAHIAYwBlAHAAdABYAFYAZQByAHMAaQBvAG4AIAAgACAAIAAgACAAIAAgAD0AIAAoACQAcwBvAGYAdAB3AGEAcgBlAC4AdQBwAGQAYQB0AGkAbgBnAF8AZABlAHQAYQBpAGwAcwAuAFYAZQByAHMAaQBvAG4ASQBuAGYAbwAgAHwAIABXAGgAZQByAGUALQBPAGIAagBlAGMAdAAgAHsAIAAkAF8ALgBuAGEAbQBlACAALQBsAGkAawBlACAAIgAqAEkAbgB0AGUAcgBjAGUAcAB0ACoAIgAgAH0AIAB8ACAAUwBlAGwAZQBjAHQALQBPAGIAagBlAGMAdAAgAC0ARQB4AHAAYQBuAGQAUAByAG8AcABlAHIAdAB5ACAAVgBlAHIAcwBpAG8AbgAgAC0ARQByAHIAbwByAEEAYwB0AGkAbwBuACAAUwBpAGwAZQBuAHQAbAB5AEMAbwBuAHQAaQBuAHUAZQApAA0ACgAgACAAIAAgAEQAZQB2AGkAYwBlAEUAbgBjAHIAeQBwAHQAaQBvAG4AVgBlAHIAcwBpAG8AbgAgACAAPQAgACgAJABzAG8AZgB0AHcAYQByAGUALgB1AHAAZABhAHQAaQBuAGcAXwBkAGUAdABhAGkAbABzAC4AVgBlAHIAcwBpAG8AbgBJAG4AZgBvACAAfAAgAFcAaABlAHIAZQAtAE8AYgBqAGUAYwB0ACAAewAgACQAXwAuAG4AYQBtAGUAIAAtAGwAaQBrAGUAIAAiACoARQBuAGMAcgB5AHAAdABpAG8AbgAqACIAIAB9ACAAfAAgAFMAZQBsAGUAYwB0AC0ATwBiAGoAZQBjAHQAIAAtAEUAeABwAGEAbgBkAFAAcgBvAHAAZQByAHQAeQAgAFYAZQByAHMAaQBvAG4AIAAtAEUAcgByAG8AcgBBAGMAdABpAG8AbgAgAFMAaQBsAGUAbgB0AGwAeQBDAG8AbgB0AGkAbgB1AGUAKQANAAoAIAAgACAAIABBAFYAUwBvAHAAaABvAHMASQBuAHQAZQByAGMAZQBwAHQAWAAgACAAIAAgACAAIAAgAD0AIAAkAEEAVgBTAG8AcABoAG8AcwBJAG4AdABlAHIAYwBlAHAAdABYAA0ACgAgACAAIAAgAEEAVgBXAGkAbgBkAG8AdwBzAEQAZQBmAGUAbgBkAGUAcgAgACAAIAAgACAAIAAgACAAPQAgACQAQQBWAFcAaQBuAGQAbwB3AHMARABlAGYAZQBuAGQAZQByAA0ACgAgACAAIAAgAEYAVwBTAG8AcABoAG8AcwBJAG4AdABlAHIAYwBlAHAAdABYACAAIAAgACAAIAAgACAAPQAgACQARgBXAFMAbwBwAGgAbwBzAEkAbgB0AGUAcgBjAGUAcAB0AFgADQAKACAAIAAgACAARgBXAFcAaQBuAGQAbwB3AHMARgBpAHIAZQB3AGEAbABsACAAIAAgACAAIAAgACAAIAA9ACAAJABGAFcAVwBpAG4AZABvAHcAcwBGAGkAcgBlAHcAYQBsAGwADQAKACAAIAAgACAARAByAGkAdgBlAHIAUwB0AGEAdAB1AHMAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAA9ACAAJABzAG8AZgB0AHcAYQByAGUALgByAHUAbgBuAGkAbgBnAF8AZABlAHQAYQBpAGwAcwAuAGQAcgBpAHYAZQByAF8AYQBzAHMAZQBzAHMAbQBlAG4AdAANAAoAIAAgACAAIABQAHIAbwBjAGUAcwBzAFMAdABhAHQAdQBzACAAIAAgACAAIAAgACAAIAAgACAAIAAgAD0AIAAkAHMAbwBmAHQAdwBhAHIAZQAuAHIAdQBuAG4AaQBuAGcAXwBkAGUAdABhAGkAbABzAC4AcAByAG8AYwBlAHMAcwBfAGEAcwBzAGUAcwBzAG0AZQBuAHQADQAKACAAIAAgACAAUwBlAHIAdgBpAGMAZQBTAHQAYQB0AHUAcwAgACAAIAAgACAAIAAgACAAIAAgACAAIAA9ACAAJABzAG8AZgB0AHcAYQByAGUALgByAHUAbgBuAGkAbgBnAF8AZABlAHQAYQBpAGwAcwAuAHMAZQByAHYAaQBjAGUAXwBhAHMAcwBlAHMAcwBtAGUAbgB0AA0ACgAgACAAIAAgAFIAdQBuAG4AaQBuAGcARAByAGkAdgBlAHIAcwAgACAAIAAgACAAIAAgACAAIAAgACAAPQAgACgAJABzAG8AZgB0AHcAYQByAGUALgByAHUAbgBuAGkAbgBnAF8AZABlAHQAYQBpAGwAcwAuAGQAcgBpAHYAZQByAF8AZABlAHQAYQBpAGwAcwAgAHwAIABXAGgAZQByAGUALQBPAGIAagBlAGMAdAAgAHsAIAAkAF8ALgByAHUAbgBuAGkAbgBnAF8AcwB0AGEAdABlACAALQBlAHEAIAAiAHIAdQBuAG4AaQBuAGcAIgAgAH0AKQAuAEMAbwB1AG4AdAANAAoAIAAgACAAIABSAHUAbgBuAGkAbgBnAFAAcgBvAGMAZQBzAHMAZQBzACAAIAAgACAAIAAgACAAIAAgAD0AIAAoACQAcwBvAGYAdAB3AGEAcgBlAC4AcgB1AG4AbgBpAG4AZwBfAGQAZQB0AGEAaQBsAHMALgBwAHIAbwBjAGUAcwBzAF8AZABlAHQAYQBpAGwAcwAgAHwAIABXAGgAZQByAGUALQBPAGIAagBlAGMAdAAgAHsAIAAkAF8ALgByAHUAbgBuAGkAbgBnAF8AcwB0AGEAdABlACAALQBlAHEAIAAiAHIAdQBuAG4AaQBuAGcAIgAgAH0AKQAuAEMAbwB1AG4AdAANAAoAIAAgACAAIABSAHUAbgBuAGkAbgBnAFMAZQByAHYAaQBjAGUAcwAgACAAIAAgACAAIAAgACAAIAAgAD0AIAAoACQAcwBvAGYAdAB3AGEAcgBlAC4AcgB1AG4AbgBpAG4AZwBfAGQAZQB0AGEAaQBsAHMALgBzAGUAcgB2AGkAYwBlAF8AZABlAHQAYQBpAGwAcwAgAHwAIABXAGgAZQByAGUALQBPAGIAagBlAGMAdAAgAHsAIAAkAF8ALgByAHUAbgBuAGkAbgBnAF8AcwB0AGEAdABlACAALQBlAHEAIAAiAHIAdQBuAG4AaQBuAGcAIgAgAH0AKQAuAEMAbwB1AG4AdAANAAoAIAAgACAAIABDAGUAbgB0AHIAYQBsAFAAbwBsAGwAUwBlAHIAdgBlAHIAUwB0AGEAdAB1AHMAIAAgAD0AIAAoACQAcwBvAGYAdAB3AGEAcgBlAC4AYwBvAG0AbQB1AG4AaQBjAGEAdABpAG8AbgBfAGQAZQB0AGEAaQBsAHMALgBjAGgAYQBuAG4AZQBsAHMAIAB8ACAAVwBoAGUAcgBlAC0ATwBiAGoAZQBjAHQAIAB7ACAAJABfAC4AbgBhAG0AZQAgAC0AZQBxACAAIgBDAGUAbgB0AHIAYQBsACAAUABvAGwAbAAgAFMAZQByAHYAZQByACIAIAB9ACAAfAAgAFMAZQBsAGUAYwB0AC0ATwBiAGoAZQBjAHQAIAAtAEUAeABwAGEAbgBkAFAAcgBvAHAAZQByAHQAeQAgAHMAdABhAHQAZQAgAC0ARQByAHIAbwByAEEAYwB0AGkAbwBuACAAUwBpAGwAZQBuAHQAbAB5AEMAbwBuAHQAaQBuAHUAZQApAA0ACgAgACAAIAAgAEMAZQBuAHQAcgBhAGwAUAB1AHMAaABTAGUAcgB2AGUAcgBTAHQAYQB0AHUAcwAgACAAPQAgACgAJABzAG8AZgB0AHcAYQByAGUALgBjAG8AbQBtAHUAbgBpAGMAYQB0AGkAbwBuAF8AZABlAHQAYQBpAGwAcwAuAGMAaABhAG4AbgBlAGwAcwAgAHwAIABXAGgAZQByAGUALQBPAGIAagBlAGMAdAAgAHsAIAAkAF8ALgBuAGEAbQBlACAALQBlAHEAIAAiAEMAZQBuAHQAcgBhAGwAIABQAHUAcwBoACAAUwBlAHIAdgBlAHIAIgAgAH0AIAB8ACAAUwBlAGwAZQBjAHQALQBPAGIAagBlAGMAdAAgAC0ARQB4AHAAYQBuAGQAUAByAG8AcABlAHIAdAB5ACAAcwB0AGEAdABlACAALQBFAHIAcgBvAHIAQQBjAHQAaQBvAG4AIABTAGkAbABlAG4AdABsAHkAQwBvAG4AdABpAG4AdQBlACkADQAKAH0ADQAKAA0ACgAkAG8AdQB0AEUAbgBkAHAAbwBpAG4AdABIAGUAYQBsAHQAaABTAHQAYQB0AHUAcwAgAD0AIAAkAHIAZQBzAHUAbAB0AC4ARQBuAGQAcABvAGkAbgB0AEgAZQBhAGwAdABoAFMAdABhAHQAdQBzAA0ACgAkAG8AdQB0AFQAaAByAGUAYQB0AFAAcgBvAHQAZQBjAHQAaQBvAG4AUwB0AGEAdAB1AHMAIAA9ACAAJAByAGUAcwB1AGwAdAAuAFQAaAByAGUAYQB0AFAAcgBvAHQAZQBjAHQAaQBvAG4AUwB0AGEAdAB1AHMADQAKACQAbwB1AHQAVABoAHIAZQBhAHQAQwBvAHUAbgB0ACAAPQAgACQAcgBlAHMAdQBsAHQALgBUAGgAcgBlAGEAdABDAG8AdQBuAHQADQAKACQAbwB1AHQAQQBkAG0AaQBuAEkAcwBvAGwAYQB0AGkAbwBuACAAPQAgACQAcgBlAHMAdQBsAHQALgBBAGQAbQBpAG4ASQBzAG8AbABhAHQAaQBvAG4ADQAKACQAbwB1AHQAQQBkAGEAcAB0AGkAdgBlAEEAdAB0AGEAYwBrAFAAcgBvAHQAZQBjAHQAaQBvAG4AIAA9ACAAJAByAGUAcwB1AGwAdAAuAEEAZABhAHAAdABpAHYAZQBBAHQAdABhAGMAawBQAHIAbwB0AGUAYwB0AGkAbwBuAA0ACgAkAG8AdQB0AEIAZQBoAGEAdgBpAG8AcgBhAGwASQBzAG8AbABhAHQAaQBvAG4AIAA9ACAAJAByAGUAcwB1AGwAdAAuAEIAZQBoAGEAdgBpAG8AcgBhAGwASQBzAG8AbABhAHQAaQBvAG4ADQAKACQAbwB1AHQAUwB5AG4AYwBTAGUAYwBTAHQAYQB0AHUAcwAgAD0AIAAkAHIAZQBzAHUAbAB0AC4AUwB5AG4AYwBTAGUAYwBTAHQAYQB0AHUAcwANAAoAJABvAHUAdABTAG8AZgB0AHcAYQByAGUAUwB0AGEAdAB1AHMAIAA9ACAAJAByAGUAcwB1AGwAdAAuAFMAbwBmAHQAdwBhAHIAZQBTAHQAYQB0AHUAcwANAAoAJABvAHUAdABDAG8AbQBtAHUAbgBpAGMAYQB0AGkAbwBuAFMAdABhAHQAdQBzACAAPQAgACQAcgBlAHMAdQBsAHQALgBDAG8AbQBtAHUAbgBpAGMAYQB0AGkAbwBuAFMAdABhAHQAdQBzAA0ACgAkAG8AdQB0AE8AcABlAHIAYQB0AGkAbwBuAGEAbABTAHQAYQB0AHUAcwAgAD0AIAAkAHIAZQBzAHUAbAB0AC4ATwBwAGUAcgBhAHQAaQBvAG4AYQBsAFMAdABhAHQAdQBzAA0ACgAkAG8AdQB0AFUAcABkAGEAdABpAG4AZwBTAHQAYQB0AHUAcwAgAD0AIAAkAHIAZQBzAHUAbAB0AC4AVQBwAGQAYQB0AGkAbgBnAFMAdABhAHQAdQBzAA0ACgAkAG8AdQB0AEQAbwB3AG4AbABvAGEAZABTAHQAYQB0AHUAcwAgAD0AIAAkAHIAZQBzAHUAbAB0AC4ARABvAHcAbgBsAG8AYQBkAFMAdABhAHQAdQBzAA0ACgAkAG8AdQB0AEkAbgBzAHQAYQBsAGwAUwB0AGEAdAB1AHMAIAA9ACAAJAByAGUAcwB1AGwAdAAuAEkAbgBzAHQAYQBsAGwAUwB0AGEAdAB1AHMADQAKACQAbwB1AHQAUgBlAGIAbwBvAHQAUgBlAHEAdQBpAHIAZQBkACAAPQAgACQAcgBlAHMAdQBsAHQALgBSAGUAYgBvAG8AdABSAGUAcQB1AGkAcgBlAGQADQAKACQAbwB1AHQAUwB5AHMAdABlAG0ASABlAGEAbAB0AGgAUwB0AGEAdAB1AHMAIAA9ACAAJAByAGUAcwB1AGwAdAAuAFMAeQBzAHQAZQBtAEgAZQBhAGwAdABoAFMAdABhAHQAdQBzAA0ACgAkAG8AdQB0AEgAYQByAGQAdwBhAHIAZQBTAHQAYQB0AHUAcwAgAD0AIAAkAHIAZQBzAHUAbAB0AC4ASABhAHIAZAB3AGEAcgBlAFMAdABhAHQAdQBzAA0ACgAkAG8AdQB0AFMAZQBjAHUAcgBpAHQAeQBQAHIAbwBkAHUAYwB0AHMAUwB0AGEAdAB1AHMAIAA9ACAAJAByAGUAcwB1AGwAdAAuAFMAZQBjAHUAcgBpAHQAeQBQAHIAbwBkAHUAYwB0AHMAUwB0AGEAdAB1AHMADQAKACQAbwB1AHQATABhAHMAdABTAHkAcwB0AGUAbQBVAHAAZABhAHQAZQAgAD0AIAAkAHIAZQBzAHUAbAB0AC4ATABhAHMAdABTAHkAcwB0AGUAbQBVAHAAZABhAHQAZQANAAoAJABvAHUAdABEAGEAeQBzAFMAaQBuAGMAZQBMAGEAcwB0AFUAcABkAGEAdABlACAAPQAgACQAcgBlAHMAdQBsAHQALgBEAGEAeQBzAFMAaQBuAGMAZQBMAGEAcwB0AFUAcABkAGEAdABlAA0ACgAkAG8AdQB0AEMAbwByAGUAQQBnAGUAbgB0AFYAZQByAHMAaQBvAG4AIAA9ACAAJAByAGUAcwB1AGwAdAAuAEMAbwByAGUAQQBnAGUAbgB0AFYAZQByAHMAaQBvAG4ADQAKACQAbwB1AHQASQBuAHQAZQByAGMAZQBwAHQAWABWAGUAcgBzAGkAbwBuACAAPQAgACQAcgBlAHMAdQBsAHQALgBJAG4AdABlAHIAYwBlAHAAdABYAFYAZQByAHMAaQBvAG4ADQAKACQAbwB1AHQARABlAHYAaQBjAGUARQBuAGMAcgB5AHAAdABpAG8AbgBWAGUAcgBzAGkAbwBuACAAPQAgACQAcgBlAHMAdQBsAHQALgBEAGUAdgBpAGMAZQBFAG4AYwByAHkAcAB0AGkAbwBuAFYAZQByAHMAaQBvAG4ADQAKACQAbwB1AHQAQQBWAFMAbwBwAGgAbwBzAEkAbgB0AGUAcgBjAGUAcAB0AFgAIAA9ACAAJAByAGUAcwB1AGwAdAAuAEEAVgBTAG8AcABoAG8AcwBJAG4AdABlAHIAYwBlAHAAdABYAA0ACgAkAG8AdQB0AEEAVgBXAGkAbgBkAG8AdwBzAEQAZQBmAGUAbgBkAGUAcgAgAD0AIAAkAHIAZQBzAHUAbAB0AC4AQQBWAFcAaQBuAGQAbwB3AHMARABlAGYAZQBuAGQAZQByAA0ACgAkAG8AdQB0AEYAVwBTAG8AcABoAG8AcwBJAG4AdABlAHIAYwBlAHAAdABYACAAPQAgACQAcgBlAHMAdQBsAHQALgBGAFcAUwBvAHAAaABvAHMASQBuAHQAZQByAGMAZQBwAHQAWAANAAoAJABvAHUAdABGAFcAVwBpAG4AZABvAHcAcwBGAGkAcgBlAHcAYQBsAGwAIAA9ACAAJAByAGUAcwB1AGwAdAAuAEYAVwBXAGkAbgBkAG8AdwBzAEYAaQByAGUAdwBhAGwAbAANAAoAJABvAHUAdABEAHIAaQB2AGUAcgBTAHQAYQB0AHUAcwAgAD0AIAAkAHIAZQBzAHUAbAB0AC4ARAByAGkAdgBlAHIAUwB0AGEAdAB1AHMADQAKACQAbwB1AHQAUAByAG8AYwBlAHMAcwBTAHQAYQB0AHUAcwAgAD0AIAAkAHIAZQBzAHUAbAB0AC4AUAByAG8AYwBlAHMAcwBTAHQAYQB0AHUAcwANAAoAJABvAHUAdABTAGUAcgB2AGkAYwBlAFMAdABhAHQAdQBzACAAPQAgACQAcgBlAHMAdQBsAHQALgBTAGUAcgB2AGkAYwBlAFMAdABhAHQAdQBzAA0ACgAkAG8AdQB0AFIAdQBuAG4AaQBuAGcARAByAGkAdgBlAHIAcwAgAD0AIAAkAHIAZQBzAHUAbAB0AC4AUgB1AG4AbgBpAG4AZwBEAHIAaQB2AGUAcgBzAA0ACgAkAG8AdQB0AFIAdQBuAG4AaQBuAGcAUAByAG8AYwBlAHMAcwBlAHMAIAA9ACAAJAByAGUAcwB1AGwAdAAuAFIAdQBuAG4AaQBuAGcAUAByAG8AYwBlAHMAcwBlAHMADQAKACQAbwB1AHQAUgB1AG4AbgBpAG4AZwBTAGUAcgB2AGkAYwBlAHMAIAA9ACAAJAByAGUAcwB1AGwAdAAuAFIAdQBuAG4AaQBuAGcAUwBlAHIAdgBpAGMAZQBzAA0ACgAkAG8AdQB0AEMAZQBuAHQAcgBhAGwAUABvAGwAbABTAGUAcgB2AGUAcgBTAHQAYQB0AHUAcwAgAD0AIAAkAHIAZQBzAHUAbAB0AC4AQwBlAG4AdAByAGEAbABQAG8AbABsAFMAZQByAHYAZQByAFMAdABhAHQAdQBzAA0ACgAkAG8AdQB0AEMAZQBuAHQAcgBhAGwAUAB1AHMAaABTAGUAcgB2AGUAcgBTAHQAYQB0AHUAcwAgAD0AIAAkAHIAZQBzAHUAbAB0AC4AQwBlAG4AdAByAGEAbABQAHUAcwBoAFMAZQByAHYAZQByAFMAdABhAHQAdQBzAA==">
+          <p:RunPowerShellScript.InArgs>
+            <scg:Dictionary x:TypeArguments="x:String, p:InArg" />
+          </p:RunPowerShellScript.InArgs>
+          <p:RunPowerShellScript.OutArgs>
+            <p:OutArg x:Key="outCoreAgentVersion" ArgType="string" DisplayName="outCoreAgentVersion" Name="outCoreAgentVersion">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outCoreAgentVersion]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outDaysSinceLastUpdate" ArgType="number" DisplayName="outDaysSinceLastUpdate" Name="outDaysSinceLastUpdate">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:Double">[RunPowerShellScript_outDaysSinceLastUpdate]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outLastSystemUpdate" ArgType="string" DisplayName="outLastSystemUpdate" Name="outLastSystemUpdate">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outLastSystemUpdate]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outSecurityProductsStatus" ArgType="string" DisplayName="outSecurityProductsStatus" Name="outSecurityProductsStatus">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outSecurityProductsStatus]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outHardwareStatus" ArgType="string" DisplayName="outHardwareStatus" Name="outHardwareStatus">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outHardwareStatus]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outSystemHealthStatus" ArgType="string" DisplayName="outSystemHealthStatus" Name="outSystemHealthStatus">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outSystemHealthStatus]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outRebootRequired" ArgType="string" DisplayName="outRebootRequired" Name="outRebootRequired">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outRebootRequired]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outInstallStatus" ArgType="string" DisplayName="outInstallStatus" Name="outInstallStatus">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outInstallStatus]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outDownloadStatus" ArgType="string" DisplayName="outDownloadStatus" Name="outDownloadStatus">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outDownloadStatus]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outUpdatingStatus" ArgType="string" DisplayName="outUpdatingStatus" Name="outUpdatingStatus">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outUpdatingStatus]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outOperationalStatus" ArgType="string" DisplayName="outOperationalStatus" Name="outOperationalStatus">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outOperationalStatus]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outCommunicationStatus" ArgType="string" DisplayName="outCommunicationStatus" Name="outCommunicationStatus">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outCommunicationStatus]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outSoftwareStatus" ArgType="string" DisplayName="outSoftwareStatus" Name="outSoftwareStatus">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outSoftwareStatus]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outSyncSecStatus" ArgType="string" DisplayName="outSyncSecStatus" Name="outSyncSecStatus">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outSyncSecStatus]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outAdaptiveAttackProtection" ArgType="string" DisplayName="outAdaptiveAttackProtection" Name="outAdaptiveAttackProtection">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outAdaptiveAttackProtection]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outBehavioralIsolation" ArgType="string" DisplayName="outBehavioralIsolation" Name="outBehavioralIsolation">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outBehavioralIsolation]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outAdminIsolation" ArgType="string" DisplayName="outAdminIsolation" Name="outAdminIsolation">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outAdminIsolation]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outThreatProtectionStatus" ArgType="string" DisplayName="outThreatProtectionStatus" Name="outThreatProtectionStatus">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outThreatProtectionStatus]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outThreatCount" ArgType="number" DisplayName="outThreatCount" Name="outThreatCount">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:Double">[RunPowerShellScript_outThreatCount]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outEndpointHealthStatus" ArgType="string" DisplayName="outEndpointHealthStatus" Name="outEndpointHealthStatus">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outEndpointHealthStatus]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outInterceptXVersion" ArgType="string" DisplayName="outInterceptXVersion" Name="outInterceptXVersion">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outInterceptXVersion]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outDeviceEncryptionVersion" ArgType="string" DisplayName="outDeviceEncryptionVersion" Name="outDeviceEncryptionVersion">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outDeviceEncryptionVersion]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outAVSophosInterceptX" ArgType="string" DisplayName="outAVSophosInterceptX" Name="outAVSophosInterceptX">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outAVSophosInterceptX]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outAVWindowsDefender" ArgType="string" DisplayName="outAVWindowsDefender" Name="outAVWindowsDefender">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outAVWindowsDefender]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outFWSophosInterceptX" ArgType="string" DisplayName="outFWSophosInterceptX" Name="outFWSophosInterceptX">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outFWSophosInterceptX]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outFWWindowsFirewall" ArgType="string" DisplayName="outFWWindowsFirewall" Name="outFWWindowsFirewall">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outFWWindowsFirewall]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outDriverStatus" ArgType="string" DisplayName="outDriverStatus" Name="outDriverStatus">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outDriverStatus]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outProcessStatus" ArgType="string" DisplayName="outProcessStatus" Name="outProcessStatus">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outProcessStatus]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outServiceStatus" ArgType="string" DisplayName="outServiceStatus" Name="outServiceStatus">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outServiceStatus]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outRunningDrivers" ArgType="number" DisplayName="outRunningDrivers" Name="outRunningDrivers">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:Double">[RunPowerShellScript_outRunningDrivers]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outRunningProcesses" ArgType="number" DisplayName="outRunningProcesses" Name="outRunningProcesses">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:Double">[RunPowerShellScript_outRunningProcesses]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outRunningServices" ArgType="number" DisplayName="outRunningServices" Name="outRunningServices">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:Double">[RunPowerShellScript_outRunningServices]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outCentralPollServerStatus" ArgType="string" DisplayName="outCentralPollServerStatus" Name="outCentralPollServerStatus">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outCentralPollServerStatus]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+            <p:OutArg x:Key="outCentralPushServerStatus" ArgType="string" DisplayName="outCentralPushServerStatus" Name="outCentralPushServerStatus">
+              <p:OutArg.Arg>
+                <OutArgument x:TypeArguments="x:String">[RunPowerShellScript_outCentralPushServerStatus]</OutArgument>
+              </p:OutArg.Arg>
+            </p:OutArg>
+          </p:RunPowerShellScript.OutArgs>
+        </p:RunPowerShellScript>
+      </p:PolicySequence.Activities>
+      <p:PolicySequence.Variables>
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_OutPut_64" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_ResultString" />
+        <Variable x:TypeArguments="scg:IEnumerable(x:Object)" Name="RunPowerShellScript_Results_x64" />
+        <Variable x:TypeArguments="x:Double" Name="RunPowerShellScript_Result" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outEndpointHealthStatus" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outThreatProtectionStatus" />
+        <Variable x:TypeArguments="x:Double" Name="RunPowerShellScript_outThreatCount" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outAdminIsolation" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outAdaptiveAttackProtection" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outBehavioralIsolation" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outSyncSecStatus" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outSoftwareStatus" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outCommunicationStatus" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outOperationalStatus" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outUpdatingStatus" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outDownloadStatus" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outInstallStatus" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outRebootRequired" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outSystemHealthStatus" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outHardwareStatus" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outSecurityProductsStatus" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outLastSystemUpdate" />
+        <Variable x:TypeArguments="x:Double" Name="RunPowerShellScript_outDaysSinceLastUpdate" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outCoreAgentVersion" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outInterceptXVersion" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outDeviceEncryptionVersion" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outAVSophosInterceptX" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outAVWindowsDefender" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outFWSophosInterceptX" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outFWWindowsFirewall" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outDriverStatus" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outProcessStatus" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outServiceStatus" />
+        <Variable x:TypeArguments="x:Double" Name="RunPowerShellScript_outRunningDrivers" />
+        <Variable x:TypeArguments="x:Double" Name="RunPowerShellScript_outRunningProcesses" />
+        <Variable x:TypeArguments="x:Double" Name="RunPowerShellScript_outRunningServices" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outCentralPollServerStatus" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_outCentralPushServerStatus" />
+      </p:PolicySequence.Variables>
+    </p:PolicySequence>
+  </Activity>
+</Policy>

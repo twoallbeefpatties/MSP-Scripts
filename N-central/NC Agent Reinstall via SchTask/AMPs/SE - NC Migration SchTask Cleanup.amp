@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><Policy ID="416536be-46bb-4138-ab35-47203f2ddf6f" Name="SE - NC Migration SchTask Cleanup" Description="VGhpcyBBTVAgd2lsbCBjbGVhbiB1cCB0aGUgdGVtcCBkaXJlY3Rvcnkgb2YgdGhlIG1pZ3JhdGlvbiBmb2xkZXIgYW5kIHJlbW92ZSB0aGUgc2NoZWR1bGVkIHRhc2sgcHJlc2VudCBvbiB0aGUgbWFjaGluZQ==" Version="2.10.0.19" RemoteCategory="0" ExecutionType="Local" MinimumPSVersionRequired="0.0.0">
+  <Object ID="{26ef66d8-c320-40cc-a887-55ae7c34f8d8}" Type="{B6FA6D8B-EEAA-47A6-8463-7F9A4F5BBB6E}" Data="&lt;xml /&gt;" />
+  <LinkManager xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.datacontract.org/2004/07/PolicyExecutor">
+    <hashset xmlns:d2p1="http://schemas.datacontract.org/2004/07/System" />
+  </LinkManager>
+  <Diagnostics OriginalVersion="2.96.0.1" />
+  <Activity mc:Ignorable="sap sads" x:Class="Policy Builder" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:mva="clr-namespace:Microsoft.VisualBasic.Activities;assembly=System.Activities" xmlns:p="clr-namespace:PolicyExecutor;assembly=PolicyExecutionEngine" xmlns:sads="http://schemas.microsoft.com/netfx/2010/xaml/activities/debugger" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=mscorlib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <x:Members>
+      <x:Property Name="PolicyGUID" Type="InArgument(x:String)" />
+    </x:Members>
+    <sap:VirtualizedContainerService.HintSize>504,742.4</sap:VirtualizedContainerService.HintSize>
+    <mva:VisualBasic.Settings>Assembly references and imported namespaces serialized as XML namespaces</mva:VisualBasic.Settings>
+    <p:PolicySequence DisplayName="Policy Builder" sap:VirtualizedContainerService.HintSize="504,742.4" mva:VisualBasic.Settings="Assembly references and imported namespaces serialized as XML namespaces">
+      <p:PolicySequence.Activities>
+        <p:RunPowerShellScript genArgEvent="{x:Null}" AssemblyName="PolicyExecutionEngine, Version=2.96.0.1, Culture=neutral, PublicKeyToken=null" DisplayName="Run PowerShell Script" sap:VirtualizedContainerService.HintSize="467.2,519.2" Moniker="439f7755-76b2-4258-87f5-e45d84e8b706" OutPut_64="[RunPowerShellScript_OutPut_64]" Result="[RunPowerShellScript_Result]" ResultString="[RunPowerShellScript_ResultString]" Results_x64="[RunPowerShellScript_Results_x64]" RunAsCurrentLoggedOnUser="False" ScriptExecutionMethod="ExecuteDebug" TypeName="RunPowerShellScript" m_bTextLinkChange="False" script="JABjAGwAZQBhAG4ARgBvAGwAZABlAHIAIAA9ACAAIgBDADoAXABOAGEAYgBsAGUATQBpAGcAcgBhAHQAaQBvAG4AVABlAG0AcAAiAA0ACgAkAHQAYQBzAGsATgBhAG0AZQAgAD0AIAAiAE4ALQBhAGIAbABlACAATQBpAGcAcgBhAHQAaQBvAG4AIABBAGcAZQBuAHQAIABEAGUAcABsAG8AeQBtAGUAbgB0ACIADQAKAA0ACgAkAHQAYQBzAGsAIAA9ACAARwBlAHQALQBTAGMAaABlAGQAdQBsAGUAZABUAGEAcwBrACAALQBUAGEAcwBrAE4AYQBtAGUAIAAkAHQAYQBzAGsATgBhAG0AZQANAAoAaQBmACAAKAAkAHQAYQBzAGsAKQAgAHsADQAKACAAIAAgACAAVQBuAHIAZQBnAGkAcwB0AGUAcgAtAFMAYwBoAGUAZAB1AGwAZQBkAFQAYQBzAGsAIAAtAFQAYQBzAGsATgBhAG0AZQAgACQAdABhAHMAawBOAGEAbQBlACAALQBDAG8AbgBmAGkAcgBtADoAJABmAGEAbABzAGUADQAKAH0ADQAKAGUAbABzAGUAIAB7AA0ACgAgACAAIAAgAFcAcgBpAHQAZQAtAE8AdQB0AHAAdQB0ACAAIgBUAGEAcwBrACAAJAB0AGEAcwBrAE4AYQBtAGUAIABkAG8AZQBzACAAbgBvAHQAIABlAHgAaQBzAHQAIgANAAoAfQANAAoADQAKACMAcgBlAG0AbwB2AGUAIAB0AGUAbQBwACAAZgBvAGwAZABlAHIADQAKAGkAZgAgACgAVABlAHMAdAAtAFAAYQB0AGgAIAAkAGMAbABlAGEAbgBGAG8AbABkAGUAcgApACAAewANAAoAIAAgACAAIABSAGUAbQBvAHYAZQAtAEkAdABlAG0AIAAtAFAAYQB0AGgAIAAkAGMAbABlAGEAbgBGAG8AbABkAGUAcgAgAC0AUgBlAGMAdQByAHMAZQAgAC0ARgBvAHIAYwBlAA0ACgB9AA0ACgBlAGwAcwBlACAAewANAAoAIAAgACAAIABXAHIAaQB0AGUALQBPAHUAdABwAHUAdAAgACIARgBvAGwAZABlAHIAIAAkAGMAbABlAGEAbgBGAG8AbABkAGUAcgAgAGQAbwBlAHMAIABuAG8AdAAgAGUAeABpAHMAdAAiAA0ACgB9AA==">
+          <p:RunPowerShellScript.InArgs>
+            <scg:Dictionary x:TypeArguments="x:String, p:InArg" />
+          </p:RunPowerShellScript.InArgs>
+          <p:RunPowerShellScript.OutArgs>
+            <scg:Dictionary x:TypeArguments="x:String, p:OutArg" />
+          </p:RunPowerShellScript.OutArgs>
+        </p:RunPowerShellScript>
+      </p:PolicySequence.Activities>
+      <p:PolicySequence.Variables>
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_OutPut_64" />
+        <Variable x:TypeArguments="x:String" Name="RunPowerShellScript_ResultString" />
+        <Variable x:TypeArguments="scg:IEnumerable(x:Object)" Name="RunPowerShellScript_Results_x64" />
+        <Variable x:TypeArguments="x:Double" Name="RunPowerShellScript_Result" />
+      </p:PolicySequence.Variables>
+    </p:PolicySequence>
+  </Activity>
+</Policy>
